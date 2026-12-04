@@ -7,6 +7,13 @@
 <meta name="description" content="Revathy Radhakrishnan builds the machines behind outbound: buying-signal tools, n8n automation, CRM data operations and lead research. GTM Engineer in Bengaluru.">
 <meta property="og:title" content="Revathy Radhakrishnan · GTM Engineer">
 <meta property="og:description" content="I automate the boring parts of sales so humans can do the fun parts.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.revathy-radhakrishnan.in/">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://www.revathy-radhakrishnan.in/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Revathy Radhakrishnan","jobTitle":"GTM Engineer","url":"https://www.revathy-radhakrishnan.in/","sameAs":["https://www.linkedin.com/in/revathy-radhakrishnan"],"address":{"@type":"PostalAddress","addressLocality":"Bengaluru","addressCountry":"IN"},"knowsAbout":["Go-to-market engineering","n8n automation","CRM data operations","Lead research","SEO","Answer engine optimization","Generative engine optimization"]}
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23FF5A36'/%3E%3Ctext x='50' y='66' font-size='48' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3ERR%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -287,8 +294,8 @@ footer kbd { font: inherit; padding: 2px 6px; border: 1px solid var(--line); bor
 .file-card .subject b { font: 700 30px "Caveat", cursive; color: var(--paper-ink); margin-left: 6px; }
 .file-card .tags { font: 13px var(--mono); color: var(--paper-muted); margin-top: 10px; }
 .polaroid { background: #fff; padding: 12px 12px 44px; box-shadow: 0 16px 28px -12px rgba(0,0,0,.7); transform: rotate(var(--tilt, -3deg)); position: relative; }
-.polaroid .ph { aspect-ratio: 4/5; background: linear-gradient(135deg, #FF5A36, #FFC93C); display: grid; place-items: center; overflow: hidden; }
-.polaroid .ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.polaroid .ph { position: relative; aspect-ratio: 4/5; background: linear-gradient(135deg, #FF5A36, #FFC93C); display: grid; place-items: center; overflow: hidden; }
+.polaroid .ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
 .polaroid .ph .initials { font: 800 64px var(--display); color: #fff; }
 .polaroid .cap { position: absolute; bottom: 10px; left: 0; right: 0; text-align: center; font: 700 24px "Caveat", cursive; color: #333; }
 .identity li { list-style: none; margin-left: -18px; display: flex; gap: 10px; }
@@ -363,6 +370,36 @@ footer kbd { font: inherit; padding: 2px 6px; border: 1px solid var(--line); bor
 #dressup .dp-close { position: absolute; top: 8px; right: 10px; background: none; border: 0; cursor: pointer; font-size: 14px; color: var(--muted); }
 @media (max-width: 960px) { .bp-meta { grid-template-columns: 1fr; } }
 
+/* search journey: SEO -> AEO -> GEO */
+.sj-key { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 14px 0 0; font-size: 14.5px; color: var(--muted); }
+.sj-key b { color: var(--ink); }
+.sj-rail { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 8px; margin-top: 26px; position: relative; }
+.sj-rail::before { content: ""; position: absolute; left: 0; right: 0; top: 13px; height: 2px; background: var(--line); }
+.sj-stop { position: relative; text-align: left; background: none; border: 0; padding: 0; cursor: pointer; font: inherit; color: inherit; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; align-self: start; }
+.sj-detail.wide { grid-template-columns: 1fr 1.5fr; }
+.sj-stop .dot { display: block; width: 28px; height: 28px; border-radius: 50%; background: var(--surface); border: 2px solid var(--ink); display: grid; place-items: center; font-size: 14px; position: relative; transition: transform .2s ease; }
+.sj-stop .when { display: block; font: 600 11px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-top: 10px; }
+.sj-stop b { display: block; font: 700 15px/1.2 var(--display); margin-top: 3px; }
+.sj-stop:hover .dot { transform: scale(1.12); }
+.sj-stop[aria-selected="true"] .dot { background: var(--ink); color: var(--bg); box-shadow: 3px 3px 0 var(--tomato); }
+.sj-tags { display: flex; gap: 4px; margin-top: 6px; flex-wrap: wrap; }
+.sj-tag { font: 700 10px var(--mono); letter-spacing: .06em; padding: 2px 6px; border-radius: 999px; border: 1px solid var(--ink); }
+.sj-tag.seo { background: color-mix(in srgb, var(--teal) 22%, transparent); }
+.sj-tag.aeo { background: color-mix(in srgb, var(--sun) 40%, transparent); }
+.sj-tag.geo { background: color-mix(in srgb, var(--tomato) 26%, transparent); }
+.sj-detail { margin-top: 22px; background: var(--surface); border: 2px solid var(--ink); border-radius: 16px; box-shadow: 6px 6px 0 var(--ink); padding: 22px 24px; display: grid; grid-template-columns: 1.5fr 1fr; gap: 24px; }
+.sj-detail h3 { font-size: 23px; margin: 0; }
+.sj-detail .sj-when { font: 600 12px var(--mono); color: var(--muted); letter-spacing: .06em; text-transform: uppercase; }
+.sj-detail p { margin: 10px 0 0; color: var(--muted); }
+.sj-detail h4 { margin: 0 0 8px; font: 600 11px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--teal); }
+.sj-detail ul { margin: 0; padding-left: 18px; font-size: 14.5px; line-height: 1.5; }
+.sj-nav { display: flex; gap: 8px; margin-top: 14px; }
+@media (max-width: 960px) {
+  .sj-rail { grid-template-columns: repeat(9, 118px); overflow-x: auto; padding-bottom: 8px; }
+  .sj-rail::before { right: auto; width: calc(9 * 126px); }
+  .sj-detail, .sj-detail.wide { grid-template-columns: 1fr; gap: 14px; padding: 18px; }
+}
+
 /* colour blobs behind everything */
 .bgfx { position: fixed; inset: 0; z-index: -1; pointer-events: none; background:
   radial-gradient(640px 460px at 86% 6%, color-mix(in srgb, var(--sun) 42%, transparent), transparent 70%),
@@ -419,7 +456,8 @@ section.about { padding: 64px 0; }
 .window .shot img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
 .steps-bar { display: flex; align-items: center; gap: 12px; padding: 10px 14px; border-top: 2px solid var(--ink); background: var(--surface-2); flex-wrap: wrap; }
 .steps-bar .count { font: 600 12px var(--mono); color: var(--muted); letter-spacing: .06em; }
-.steps-bar .dots { display: flex; gap: 6px; }
+.steps-bar .dots { display: flex; gap: 6px; flex-wrap: wrap; min-width: 0; }
+.showcase .layout > * { min-width: 0; }
 .steps-bar .dots button { width: 30px; height: 30px; border-radius: 50%; border: 2px solid var(--ink); background: var(--surface); color: var(--ink); font: 700 12px var(--mono); cursor: pointer; }
 .steps-bar .dots button[aria-current="step"] { background: var(--tomato); border-color: var(--tomato); color: #fff; }
 .steps-bar .nav { display: flex; gap: 8px; margin-left: auto; }
@@ -742,7 +780,7 @@ section.about { padding: 64px 0; }
       <div class="stat"><b data-count="8">8</b><span>internal GTM tools built</span><small>with AI-assisted development</small></div>
       <div class="stat"><b data-count="41">41</b><span>n8n workflows moved from Cloud to self-hosted</span><small>41 of 41. Nobody left behind.</small></div>
       <div class="stat"><b data-count="8806" data-sep="1">8,806</b><span>CRM records backfilled from HubSpot</span><small>99% matched. Zero records harmed.</small></div>
-      <div class="stat"><b><span data-count="63">63</span>→<span data-count="92">92</span></b><span>website technical health, out of 100</span><small>13 audit cycles. Many fonts were scolded.</small></div>
+      <div class="stat"><b><span data-count="63">63</span>→<span data-count="92">92</span></b><span>website technical health, out of 100</span><small>15 audit cycles. Many fonts were scolded.</small></div>
       <div class="stat"><b><span data-count="5">5</span>→<span data-count="13">13</span></b><span>Lead Research benchmark score, out of 15</span><small>v1 vs v2, same lead, one day apart</small></div>
       <div class="stat"><b data-count="20000" data-sep="1" data-suffix="">20,000</b><span>companies enriched, filtered and scored by n8n</span><small>instead of by my eyeballs</small></div>
       <div class="stat"><b data-count="10000" data-sep="1" data-suffix="+">10,000+</b><span>ICP-aligned leads validated</span><small>US, India, Gulf, Australia, Mexico, NZ</small></div>
@@ -883,7 +921,7 @@ section.about { padding: 64px 0; }
     <p class="lede">Every version shipped to production. Known issues disclosed in the interest of transparency.</p>
     <div class="notes">
       <article class="note">
-        <div class="ver">v2.0<small>Oct 2025 →</small></div>
+        <div class="ver">Oct 2025<small>to now</small></div>
         <div>
           <h3>GTM Operations Associate</h3>
           <p class="co">AI Intime (a Vegam Solutions company) · founding team, reporting directly to the founder · Bengaluru</p>
@@ -906,7 +944,7 @@ section.about { padding: 64px 0; }
         </div>
       </article>
       <article class="note">
-        <div class="ver">v1.0<small>Oct 2024 →</small></div>
+        <div class="ver">Oct 2024<small>to now</small></div>
         <div>
           <h3>Sales and Marketing Associate</h3>
           <p class="co">Vegam Solutions · Bengaluru</p>
@@ -915,12 +953,12 @@ section.about { padding: 64px 0; }
             <li class="add">Personalised outbound across email and LinkedIn that turned cold prospects into qualified meetings</li>
             <li class="add">Account lists for manufacturing software, from power plants to food and beverage</li>
             <li class="add">Researched 390+ software directories; listed AI Intime on 32+, including G2, Capterra and Product Hunt</li>
-            <li class="bug">Known issue: realised most of this could be automated (see v2.0)</li>
+            <li class="bug">Known issue: realised most of this could be automated (see above)</li>
           </ul>
         </div>
       </article>
       <article class="note">
-        <div class="ver">v0.1<small>Jun 2021 – Oct 2024</small></div>
+        <div class="ver">Jun 2021<small>to Oct 2024</small></div>
         <div>
           <h3>Intern, Application Engineer</h3>
           <p class="co">Vegam Solutions, Hubli-Dharwad branch · alongside a B.Sc. in Electronics (Industry Track), KLE Technological University</p>
@@ -934,13 +972,39 @@ section.about { padding: 64px 0; }
   </div>
 </section>
 
+<section id="search">
+  <div class="wrap">
+    <span class="kicker">Search journey</span>
+    <h2>From "please rank us" to "please cite us".</h2>
+    <p class="lede">How I've grown AI Intime's visibility, one stop at a time: first for search engines, then for answer boxes, then for the AI assistants buyers now ask instead. Click a stop to open it.</p>
+    <div class="sj-key">
+      <span><b>SEO</b>: rank in Google and Bing</span>
+      <span><b>AEO</b>: be the direct answer (FAQs, answer boxes)</span>
+      <span><b>GEO</b>: get named and cited by ChatGPT, Gemini and Google AI Mode</span>
+    </div>
+    <div class="sj-rail" id="sjRail" role="tablist" aria-label="Search journey stops"></div>
+    <div class="sj-detail" id="sjDetail" role="tabpanel">
+      <div>
+        <span class="sj-when" id="sjWhen"></span>
+        <h3 id="sjTitle"></h3>
+        <p id="sjText"></p>
+        <div class="sj-nav">
+          <button class="btn" type="button" id="sjPrev">‹ Prev</button>
+          <button class="btn" type="button" id="sjNext">Next ›</button>
+        </div>
+      </div>
+      <div><h4 id="sjDoneH">What shipped</h4><ul id="sjDone"></ul></div>
+    </div>
+  </div>
+</section>
+
 <section id="quests">
   <div class="wrap">
     <span class="kicker">Side quests</span>
     <h2>Also, the marketing stuff.</h2>
     <p class="lede">GTM is not just pipelines. Some days it's fonts, funnels and a voice-over.</p>
     <div class="quests">
-      <div class="quest"><div class="q" aria-hidden="true">🩺</div><h3>Website doctor</h3><p>13 SEO, AEO and GEO audit cycles on aiintime.com. Health score 63 → 92, zero accessibility violations, structured data and security headers added.</p></div>
+      <div class="quest"><div class="q" aria-hidden="true">🩺</div><h3>Website doctor</h3><p>15 website audit cycles on aiintime.com (the full SEO, AEO and GEO story is just above). Health score 63 → 92, zero accessibility violations, structured data and security headers added.</p></div>
       <div class="quest"><div class="q" aria-hidden="true">📈</div><h3>Traffic plan</h3><p>Keyword research, a blog calendar, new blog posts and a new use-case page, plus GA4 funnel events so we know what actually converts.</p></div>
       <div class="quest"><div class="q" aria-hidden="true">🎬</div><h3>Explainer videos</h3><p>Product use-case videos, built with code. Yes, code. The cursor moves on its own.</p></div>
       <div class="quest"><div class="q" aria-hidden="true">✍️</div><h3>LinkedIn engine</h3><p>A content system for the company page: 94 post ideas across 10 pillars and 18 flagship posts with carousels.</p></div>
@@ -973,7 +1037,7 @@ section.about { padding: 64px 0; }
 </section>
 
 <footer>
-  <div class="wrap">Built with Claude Code and a lot of chai. No CRM records were harmed in the making of this site. · Try typing <kbd>hire</kbd> or <kbd>style</kbd>.</div>
+  <div class="wrap">Try typing <kbd>hire</kbd> or <kbd>style</kbd>.</div>
 </footer>
 
 <div class="bgfx" aria-hidden="true"></div>
@@ -1273,15 +1337,29 @@ section.about { padding: 64px 0; }
       ] },
     { id: "n8n", n: "n8n workflows", live: true, addr: "n8n · workflows", role: "Built them · list research at scale",
       d: "Before the standalone tools, account research ran as n8n workflows. Each one reads a company list from a Google Sheet, visits every website, has an AI model pull out only what the page actually says, and writes the answer back row by row. A list of thousands of companies researches itself on a schedule.",
-      p: ["Real canvases from my own workflow exports", "8 to 14 nodes per workflow", "Resumable: every finished row is marked, so a stopped run picks up where it left off", "AI reads the pages; plain code does the scoring"],
-      s: "n8n · Gemini · OpenAI · Apollo API · Google Sheets",
+      p: ["Real canvases from my own workflow exports", "7 to 16 nodes per workflow", "Resumable: every finished row is marked, so a stopped run picks up where it left off", "AI reads the pages; plain code does the scoring"],
+      s: "n8n · Gemini · OpenAI · Apollo API · LinkedIn data API · Google Sheets",
       steps: [
         { img: "n8n-1", t: "Enrich a company list", c: "On a schedule it reads the master list and skips rows already done. For each company it fetches the website, Gemini extracts the industries served, services and managed-services keywords (and answers 'NO MSP' instead of guessing), the company LinkedIn page is pulled in, a second model reads the HQ country, and the row lands in a USA or non-USA sheet. A short wait between rows keeps the APIs happy." },
         { img: "n8n-2", t: "Facts only, no guessing", c: "Every website goes to Gemini with a strict prompt: return one JSON object with only facts present in the text, and leave a field empty when it isn't there. A code node parses the answer and appends it to the results sheet, then the loop moves on." },
-        { img: "n8n-3", t: "Cloud-partner filter on 9,000 companies", c: "Scans each site's partnership and certification sections for Microsoft, AWS and Google Cloud keywords, writes what it found for each cloud, and marks the row completed so a long run can resume." },
+        { img: "n8n-3", t: "Cloud-partner filter on 9,000 companies", c: "Scans each site's partnership and certification sections for Microsoft, AWS and Google Cloud keywords, writes what it found for each cloud, and marks the row completed so a long run can resume. It grew out of an earlier, smaller Microsoft and AWS filter built the same way." },
         { img: "n8n-4", t: "What they write about", c: "Pulls the blog, article and news titles from each homepage while ignoring menus, tags, dates and 'read more' links. The titles feed content and outreach angles." },
         { img: "n8n-5", t: "Score first, then let the AI explain", c: "A code node scores industry, size, problem keywords, technology and geography into a total and a grade. GPT-4o mini is told not to change any number, only to interpret it: ICP fit summary, value hypothesis, recommended action and an outbound angle." },
-        { img: "n8n-6", t: "From an email to a full contact", c: "Splits each email into a name and a company domain, enriches the company and matches the person through the Apollo API, writes the company and person (LinkedIn, title, country) to an output sheet, and marks the row done." }
+        { img: "n8n-6", t: "From an email to a full contact", c: "Splits each email into a name and a company domain, enriches the company and matches the person through the Apollo API, writes the company and person (LinkedIn, title, country) to an output sheet, and marks the row done." },
+        { img: "n8n-7", t: "SaaS list: keywords, big customers, funding", c: "For a list of SaaS companies, each site is fetched and read three times by Gemini: once for product keywords, once for whether it names large, well-known customers, and once for funding mentions. Small code nodes clean each answer before the row is updated, and a wait between rows keeps the run polite." },
+        { img: "n8n-8", t: "Funding and news only", c: "A lighter twin of the SaaS workflow for when only one question matters: has this company raised money or been in the news lately? Same loop, same resume-safe row marking, one AI pass instead of three." },
+        { img: "n8n-9", t: "Pain points and buying signals", c: "Reads each company page and asks Gemini for the problems the company says it is trying to solve and any signs it is ready to buy, written back next to the company so outreach can open with their problem, not our product." },
+        { img: "n8n-10", t: "What a person has been posting", c: "For each profile in the sheet, pulls recent LinkedIn activity through a profile-data API and writes it back, so a first message can refer to something the person actually said." }
+      ] },
+    { id: "crm-wiring", n: "Dialer ↔ CRM wiring", live: true, addr: "n8n · dialer + CRM", role: "Rebuilt it · HubSpot → Twenty",
+      d: "When our CRM moved from HubSpot to a self-hosted Twenty CRM, the calling workflows had to move with it. I moved all 41 n8n workflows to our own server and rebuilt the one that runs the call sequence: it decides who gets called, when, what happens after each call, and keeps the dialer and the CRM in step.",
+      p: ["51-node dial workflow, runs every 27 minutes", "A second workflow syncs call outcomes back every 15 minutes", "Do Not Call checked before every single push", "One opportunity per contact, never duplicated"],
+      s: "n8n · JustCall API · Twenty CRM API · SMTP",
+      steps: [
+        { img: "n8n-11", t: "The whole call sequence", c: "Every 27 minutes it reads newly uploaded contacts from the CRM, one contact per item, and routes each through gates, three call stages, opportunity creation and a voicemail follow-up email. Every node is named for what it decides (Gate, Route, Loop, Twenty, JustCall, Email), so anyone can read the canvas." },
+        { img: "n8n-12", t: "Gates before anyone is dialled", c: "A contact is pushed to the first call campaign only if it is not marked Do Not Call, is new, has a phone number, has a product interest we sell, and has never been called. If a voicemail was left and there is an email address, one follow-up email goes out per call stage and the CRM records it as sent or failed." },
+        { img: "n8n-13", t: "Calls 2 and 3, and opportunities", c: "Call 2 waits a day and a half after call 1, call 3 waits three days after call 2, and Do Not Call is checked again before each push. A connected call with an interested or appointment-set outcome creates a CRM opportunity, but only after checking that one does not already exist." },
+        { img: "n8n-14", t: "Call outcomes back into the CRM", c: "Every 15 minutes the sync pulls recent calls from the dialer, finds each contact by phone, writes the call status, adds a call note to the contact, and copies Do Not Call flags across, so nobody is called again by mistake." }
       ] },
     { id: "event-radar", n: "Event Radar", live: true, addr: "tools · event-radar", role: "My first build · March 2026",
       d: "Finds upcoming in-person events by city or US time zone and checks each one against our ideal customer profile. It's where my tool-building started; the newer Event Explorer builds on the 260 events it found.",
@@ -1411,6 +1489,74 @@ section.about { padding: 64px 0; }
       bpRail.appendChild(b);
     });
     bpShow(0);
+  }
+
+  /* search journey */
+  var SJ = [
+    { i: "📇", w: "Apr – May 2026", n: "Get listed", tags: ["seo", "geo"],
+      t: "Before touching the website, I made sure AI Intime existed where buyers compare software. I researched 390+ B2B software directories by domain rating and cost and listed us on the ones worth it. Review sites like these are among the sources AI assistants quote when someone asks about a vendor.",
+      d: ["32+ directory listings, including G2, Capterra and Product Hunt", "A ranked list of 390+ directories to come back to"] },
+    { i: "🔧", w: "Jul 2026", n: "Fix the foundations", tags: ["seo"],
+      t: "The first audit week on aiintime.com: make sure search engines can crawl the site, that it is readable for everyone, and that every change is measured before it ships.",
+      d: ["Crawl files (robots.txt, sitemap) corrected", "Colour contrast brought up to WCAG", "A local Lighthouse workflow for every change", "Search Console confirming the site is crawled"] },
+    { i: "🏷️", w: "Aug 2026", n: "Make pages machine-readable", tags: ["seo", "aeo"],
+      t: "Search engines and AI crawlers both read structure before they read prose, so every page got a clean outline and labels a machine can trust.",
+      d: ["One H1 per page, branded titles, meta descriptions that fit", "JSON-LD structured data (schema.org) on every page", "llms.txt and llms-full.txt for AI crawlers", "One canonical host, HTTPS everywhere, asset caching"] },
+    { i: "🩺", w: "Aug – Nov 2026", n: "Audit, fix, re-audit", tags: ["seo"],
+      t: "15 audit cycles. Each one scores technical health, performance and accessibility, lists the findings, and every fix goes to staging first, then to production with a rollback ready.",
+      d: ["Technical health 63 → 92 out of 100", "Accessibility violations down to zero", "Fonts and scripts under a performance budget", "A written record for every production change"] },
+    { i: "📚", w: "Sep 2026 →", n: "One story everywhere", tags: ["aeo", "geo"],
+      t: "AI assistants repeat whatever the web says about you, so it has to say one thing. I wrote down the product context first: what AI Intime is, who buys it, which use case leads, and what we can and cannot claim. Every page, FAQ answer, listing and llms.txt line is checked against it, and it is kept current as the product changes.",
+      d: ["One product context, versioned, as the single source of truth", "Claude skills built on it, so every draft starts from the same facts", "Claim rules: only published, provable wording goes public", "Updated as priorities change (BOM Extraction now leads)"] },
+    { i: "✍️", w: "Sep – Nov 2026", n: "Answer what buyers ask", tags: ["seo", "aeo"],
+      t: "Keyword research turned into a blog calendar, and the calendar into long-form posts that answer real buyer questions. Then I turned the writing flow into Claude skills, so every post goes through the same research, review and evidence checks.",
+      d: ["Seven blog posts, from 'What is RAG?' to extracting a BOM from PDF to Excel", "A new use-case page with its explainer video", "Skills for the brief, outline, draft, a CEO-style review, claim checks and publishing"] },
+    { i: "🔭", w: "Oct – Nov 2026", n: "Ask the AI engines", tags: ["geo"],
+      t: "I asked Google AI Mode, ChatGPT and Gemini the questions our buyers ask, logged out, and saved every answer and every source. The same question set is re-run every few weeks so the results compare. It showed where AI answers come from: vendors whose pages use the buyer's exact words. The gap was wording, not missing pages.",
+      d: ["A fixed set of buyer and brand questions", "Repeat scans with the same questions", "A map of which sites AI answers cite", "A ranked list of fixes from the findings"] },
+    { i: "🧩", w: "Nov 2026", n: "Close the gaps", tags: ["aeo", "geo", "seo"],
+      t: "Then the fixes, in the order the scans pointed to: answers written in the buyer's words, on pages AI engines can quote, pushed to the search engines the same day.",
+      d: ["An FAQ page with 76 answers, each with its own link (FAQPage markup)", "Buyer-wording sections on the product pages", "Use-case videos on the site with VideoObject markup", "YouTube titles, captions and descriptions corrected", "Old-site URLs redirected or retired, stray pages pulled from Google", "New pages sent to Google, Bing and IndexNow"] },
+    { i: "🚀", w: "Dec 2026 – Mar 2027", n: "Now: earn the citations", tags: ["geo", "aeo", "seo"], h: "The plan, month by month",
+      t: "What I'm working on now. AI engines trust what other sites say about you more than what you say yourself, so this stage moves off our own website. It centres on BOM Extraction for wire-harness, cable, EMS and aerospace makers, with the same AI-answer check every month to see what moved.",
+      d: ["<b>Dec:</b> wire-harness industry page, BOM Extraction first on the homepage, a buyer FAQ on the BOM page, free listings and Wikidata, a webinar for UK makers",
+          "<b>Jan:</b> one page per buyer question (EMS quoting, aerospace RFQs, controlled drawings), trade-press articles, BOM listings on Capterra, G2 and SourceForge",
+          "<b>Feb:</b> a fair comparison page, the BOM parser live on the site, Gartner Peer Insights, trade shows in the UK and US",
+          "<b>Mar:</b> Europe and India trade press, Europe alongside the USA, a full report on what moved",
+          "<b>Every month:</b> the AI-answer scan, Search Console and Bing checks, LinkedIn three times a week"] }
+  ];
+  var sjRail = document.getElementById("sjRail");
+  if (sjRail) {
+    var sjCur = 0;
+    function sjShow(k, focus) {
+      sjCur = k; var s = SJ[k];
+      [].forEach.call(sjRail.children, function (b, j) { b.setAttribute("aria-selected", j === k ? "true" : "false"); b.tabIndex = j === k ? 0 : -1; });
+      document.getElementById("sjWhen").textContent = s.w + " · " + s.tags.map(function (t) { return t.toUpperCase(); }).join(" + ");
+      document.getElementById("sjTitle").textContent = s.i + " " + (k + 1) + ". " + s.n;
+      document.getElementById("sjText").textContent = s.t;
+      document.getElementById("sjDone").innerHTML = s.d.map(function (x) { return "<li>" + x + "</li>"; }).join("");
+      document.getElementById("sjDoneH").textContent = s.h || "What shipped";
+      document.getElementById("sjDetail").classList.toggle("wide", !!s.h);
+      document.getElementById("sjPrev").disabled = k === 0;
+      document.getElementById("sjNext").disabled = k === SJ.length - 1;
+      if (focus) sjRail.children[k].focus();
+      var b = sjRail.children[k]; if (sjRail.scrollWidth > sjRail.clientWidth) sjRail.scrollTo({ left: b.offsetLeft - 16, behavior: "smooth" });
+    }
+    SJ.forEach(function (s, k) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "sj-stop"; b.setAttribute("role", "tab");
+      b.innerHTML = '<span class="dot" aria-hidden="true">' + s.i + '</span><span class="when">' + s.w + '</span><b>' + s.n + '</b><span class="sj-tags">' +
+        s.tags.map(function (t) { return '<span class="sj-tag ' + t + '">' + t.toUpperCase() + '</span>'; }).join("") + '</span>';
+      b.addEventListener("click", function () { sjShow(k); });
+      b.addEventListener("keydown", function (e) {
+        if (e.key === "ArrowRight") { e.preventDefault(); sjShow(Math.min(k + 1, SJ.length - 1), true); }
+        if (e.key === "ArrowLeft") { e.preventDefault(); sjShow(Math.max(k - 1, 0), true); }
+      });
+      sjRail.appendChild(b);
+    });
+    document.getElementById("sjPrev").addEventListener("click", function () { if (sjCur > 0) sjShow(sjCur - 1); });
+    document.getElementById("sjNext").addEventListener("click", function () { if (sjCur < SJ.length - 1) sjShow(sjCur + 1); });
+    sjShow(0);
   }
 
   /* quiz: which tool are you? */
@@ -1796,11 +1942,12 @@ const LINES = {
   quiz: "Five questions. Choose wisely. I'm one of them.",
   cheap: "Shades on. Spend caps on.",
   notes: "Patch notes, because my career has version numbers.",
+  search: "SEO, AEO, GEO: three polite ways of saying 'please find us'.",
   quests: "Side quests: also known as my whole personality.",
   contact: "Punch me to copy my email. Gently."
 };
 const SECTIONS = [["top", "none"], ["about", "none"], ["dossier", "detective"], ["receipts", "accountant"], ["showcase", "headset"], ["machine", "hardhat"], ["blueprint", "hardhat"], ["cards", "explorer"], ["quiz", "party"],
-  ["cheap", "shades"], ["notes", "beanie"], ["quests", "explorer"], ["contact", "gloves"]]
+  ["cheap", "shades"], ["notes", "beanie"], ["search", "detective"], ["quests", "explorer"], ["contact", "gloves"]]
   .map(function (s) { return [document.getElementById(s[0]), s[1], s[0]]; }).filter(function (s) { return s[0]; });
 let current = null, manualLock = false;
 function checkSection() {
